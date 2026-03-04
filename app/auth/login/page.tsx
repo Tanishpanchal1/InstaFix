@@ -1,7 +1,7 @@
 'use client';
 
-import { SignInPage } from "@/components/ui/sign-in-flow-1";
+import { AuthForm } from "@/components/auth/auth-form";
 
-export default function SignupPage() {
-  return <SignInPage mode="signup" />;
+export default function LoginPage() {
+  return <AuthForm mode="login" />;
 }
